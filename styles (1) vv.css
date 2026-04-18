@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #e0f7fa;
+}
+
+#gato {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  font-size: 50px;
+  transform: translateY(-50%);
+  transition: transform 0.2s;
+}
